@@ -1,0 +1,19 @@
+name: email-templates
+description: Skill do zarządzania i tworzenia szablonów wiadomości email (HTML i Plain Text) w projekcie Mailer.
+topics:
+  - email
+  - templates
+  - html
+  - jinja2
+  - formatting
+applyTo:
+  - path: "**/templates/**"
+  - path: "**/*email*.html"
+  - path: "**/*email*.txt"
+  - path: "**/test_*templates*.py"
+languageDetection:
+  preferredLanguage: html
+  patterns:
+    - "html"
+    - "body"
+    - "template"
